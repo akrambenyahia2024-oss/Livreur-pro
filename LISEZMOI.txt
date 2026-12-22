@@ -1,0 +1,51 @@
+LIVREUR PRO - APPLICATION ANDROID (APK)
+=======================================
+
+Ce dossier est le projet Android de l'application livreur. Il contient l'application
+complete (ventes depuis la van, caisse, cloture de fin de journee). Elle fonctionne
+sans connexion Internet.
+
+IMPORTANT : ce projet n'a pas pu etre compile par moi (pas d'outils Android dans mon
+environnement). Il utilise une configuration standard, mais si la construction affiche
+une erreur, envoyez-moi le message : je corrige.
+
+-------------------------------------------------------------
+METHODE 1 - SANS RIEN INSTALLER (GitHub, gratuit, depuis un ordinateur)
+-------------------------------------------------------------
+1. Creez un compte gratuit sur https://github.com
+2. Cliquez sur "New repository", donnez un nom (ex. livreur-pro), laissez "Public"
+   ou "Private", puis "Create repository".
+3. Cliquez sur "uploading an existing file".
+4. Decompressez ce zip sur votre ordinateur, puis glissez TOUT son contenu dans la page
+   (y compris le dossier ".github" - il peut etre masque : activez "afficher les fichiers
+   caches" ; sinon voir plus bas). Cliquez "Commit changes".
+5. Ouvrez l'onglet "Actions". Si GitHub demande d'activer les workflows, acceptez.
+6. Choisissez "Construire l'APK" a gauche, puis "Run workflow" (bouton vert).
+7. Attendez environ 5 minutes. Ouvrez l'execution terminee et telechargez
+   "livreur-pro-apk" en bas de page (c'est un zip qui contient app-debug.apk).
+
+Si le dossier ".github" ne se televerse pas : dans GitHub, "Add file" > "Create new
+file", tapez le nom  .github/workflows/build-apk.yml  et collez le contenu du fichier
+du meme nom fourni dans ce zip.
+
+-------------------------------------------------------------
+METHODE 2 - ANDROID STUDIO (sur ordinateur)
+-------------------------------------------------------------
+1. Installez Android Studio (gratuit) : https://developer.android.com/studio
+2. Menu File > Open, choisissez ce dossier. Attendez la synchronisation Gradle.
+3. Menu Build > Build App Bundle(s) / APK(s) > Build APK(s).
+4. L'APK est dans app/build/outputs/apk/debug/app-debug.apk
+
+-------------------------------------------------------------
+INSTALLER SUR LE TELEPHONE DU LIVREUR
+-------------------------------------------------------------
+1. Envoyez le fichier app-debug.apk au telephone (WhatsApp, cable USB, Drive...).
+2. Ouvrez le fichier. Android demande d'autoriser "l'installation d'applications
+   inconnues" pour l'application utilisee : acceptez.
+3. Installez, puis ouvrez "Livreur Pro".
+
+NOTES
+- Cet APK est signe en mode "debug" : parfait pour installer chez vos livreurs.
+  Il ne convient pas a la publication sur Google Play (il faudrait une signature
+  "release" et un compte developpeur).
+- Pour modifier l'application : app/src/main/assets/index.html
